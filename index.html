@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Megamania Remake</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-top">
+            <span id="score">Score: 0</span>
+            <span id="level">Level: 1</span>
+            <span id="lives">Vidas: 3</span>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui-bottom">
+            <span>Energia:</span>
+            <div id="energy-bar-container">
+                <div id="energy-bar"></div>
+            </div>
+        </div>
+        <div id="message-overlay" class="">
+            <h1 id="message-title">MEGAMANIA</h1>
+            <div id="name-input-container">
+                <input type="text" id="player-name" placeholder="Digite seu nome" maxlength="15" autocomplete="off" />
+            </div>
+            <p id="message-subtitle">Pressione ESPAÇO para Iniciar</p>
+        </div>
+    </div>
+    <script src="audio.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
